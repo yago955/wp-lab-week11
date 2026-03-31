@@ -1,0 +1,131 @@
+.notfound-page {
+    min-height: calc(100vh - 60px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 24px;
+    animation: fadeIn 0.5s ease;
+  }
+  
+  .notfound-container {
+    max-width: 600px;
+    width: 100%;
+  }
+  
+  .notfound-content {
+    text-align: center;
+    animation: scaleIn 0.6s ease;
+  }
+  
+  .error-code {
+    font-size: 120px;
+    font-weight: 800;
+    background: linear-gradient(135deg, var(--accent-primary) 0%, #bf5af2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    line-height: 1;
+    margin-bottom: 24px;
+    animation: pulse 2s ease-in-out infinite;
+  }
+  
+  .error-title {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    color: var(--text-primary);
+  }
+  
+  .error-description {
+    font-size: 18px;
+    color: var(--text-secondary);
+    margin-bottom: 40px;
+    line-height: 1.6;
+  }
+  
+  /* Floating Illustration */
+  .error-illustration {
+    position: relative;
+    height: 120px;
+    margin-bottom: 40px;
+  }
+  
+  .floating-icon {
+    position: absolute;
+    font-size: 48px;
+    animation: float 3s ease-in-out infinite;
+  }
+  
+  .floating-icon:nth-child(1) {
+    left: 20%;
+    top: 0;
+  }
+  
+  .floating-icon:nth-child(2) {
+    left: 50%;
+    top: 20px;
+    transform: translateX(-50%);
+    animation-delay: 0.5s;
+  }
+  
+  .floating-icon:nth-child(3) {
+    right: 20%;
+    top: 0;
+    animation-delay: 1s;
+  }
+  
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-20px);
+    }
+  }
+  
+  .home-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 32px;
+    background: var(--accent-primary);
+    color: white;
+    text-decoration: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+  }
+  
+  .home-button:hover {
+    background: var(--accent-hover);
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+  }
+  
+  .home-button .arrow {
+    font-size: 20px;
+    transition: transform 0.3s ease;
+  }
+  
+  .home-button:hover .arrow {
+    transform: translateX(4px);
+  }
+  
+  @media (max-width: 768px) {
+    .error-code {
+      font-size: 80px;
+    }
+    
+    .error-title {
+      font-size: 28px;
+    }
+    
+    .error-description {
+      font-size: 16px;
+    }
+    
+    .floating-icon {
+      font-size: 36px;
+    }
+  }
